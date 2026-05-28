@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "John Doe",
+    "Age": 30,
+    "City": "New York",
+    "UserType": null
+  },
+  {
+    "Name": "Jane Smith",
+    "Age": 25,
+    "City": "London",
+    "UserType": null
+  },
+  {
+    "Name": "Alice Brown",
+    "Age": 28,
+    "City": "Toronto",
+    "UserType": null
+  }
+]

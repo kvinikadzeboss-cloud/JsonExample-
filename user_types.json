@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "Alice Brown",
+    "Age": 35,
+    "City": "Toronto",
+    "UserType": "admin",
+    "Department": "IT",
+    "AccessLevel": 5
+  },
+  {
+    "Name": "John Doe",
+    "Age": 30,
+    "City": "New York",
+    "UserType": "user",
+    "SubscriptionPlan": "Premium"
+  },
+  {
+    "Name": "Jane Smith",
+    "Age": 25,
+    "City": "London",
+    "UserType": "user",
+    "SubscriptionPlan": "Free"
+  }
+]
